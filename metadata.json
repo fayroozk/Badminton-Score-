@@ -1,0 +1,6 @@
+{
+  "name": "Badminton Scoreboard",
+  "description": "A professional badminton scoreboard with voice announcements, settings, and ring click control.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

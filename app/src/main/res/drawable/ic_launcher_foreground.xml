@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Outer accent glow/circle -->
+    <path
+        android:fillColor="#15FFFFFF"
+        android:pathData="M54,54m-33,0a33,33 0,1 1,66 0a33,33 0,1 1,-66 0" />
+        
+    <!-- Shuttlecock Feathers (skirt) -->
+    <path
+        android:fillColor="#FFFDEC"
+        android:pathData="M42,32 L66,32 L60,68 L48,68 Z" />
+        
+    <!-- Feather ribs/stems -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"
+        android:pathData="M45,32 L50,68 M54,32 L54,68 M63,32 L58,68" />
+        
+    <!-- Horizontal support bands -->
+    <path
+        android:strokeColor="#FFD54F"
+        android:strokeWidth="2"
+        android:pathData="M43,44 L65,44 M45,56 L63,56" />
+
+    <!-- Shuttlecock Cork / Base (semicircle at bottom) -->
+    <path
+        android:fillColor="#FF7043"
+        android:pathData="M47,68 C47,75 54,78 61,68 Z" />
+        
+</vector>
